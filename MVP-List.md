@@ -1,6 +1,6 @@
-1. User Auth
-2. Clubs
-3. Github Hosted to mooovie.club
+1. Github Hosted to mooovie.club
+2. User Auth
+3. Clubs 
 4. Hit movie database api (http://www.omdbapi.com/), 
     * Show stats on movies. 
 5. Internal rating system
