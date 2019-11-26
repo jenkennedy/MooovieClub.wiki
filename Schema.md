@@ -4,10 +4,10 @@
 - first name
 - last name
 
-`role`
+**`role`**
 - role name
 
-`clubs`
+**`clubs`**
 - club name
 - manager_id (look up)
 - founder_id
@@ -15,18 +15,18 @@
 - movie_watch_list
 - watch_deadline
 
-`irs`
+**`irs`**
 - num of cows
 - body (optional)
 
 
-`movies`
+**`movies`**
 - title
 - rating
 - length
 - thumbnail
 - description 
 
-Bonus:
+**Bonus:**
 Schedule
-
+Annotations/comments while movie is going
