@@ -1,5 +1,6 @@
 ### 1. Github Hosted to mooovie.club
 ### 2. User Auth
+* adsfasdf
     * different roles: cattle herder (manager), cow (participant), founder
 ### 3. Clubs
     * invitations
