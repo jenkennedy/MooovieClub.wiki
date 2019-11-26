@@ -5,4 +5,5 @@ Design Documents:
 * Schema
 * Frontend Routes
 * Backend Routes
+* Wireframes
 * [git Workflow](https://github.com/jenkennedy/MooovieClub/wiki/git-Workflow)
